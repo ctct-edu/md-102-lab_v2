@@ -76,7 +76,7 @@ SEA-DEV1／2は Microsoft Entra 参加後に Intune に登録します。SEA-DEV
 > - **都道府県**: `ワシントン`
 > - **郵便番号**: `98052`
 > - **電話**: `425-555-1234`
-> - **メール アドレス**: `admin@<TenantPrefix>.onmicrosoft.com`
+> - **メール アドレス**: `admin@(ご自身のTenantPrefix).onmicrosoft.com`
 > 8. **今すぐ試す**を選択して試用版を有効化します。
 > 9. Intune 管理センターに戻ります。**テナント管理 → Intune アドオン**を更新します。**アドオン**タブを選択すると、数分以内に **Microsoft Intune Suite Trial** が **購入済み数量** **250** で一覧に表示されます。Suite には次が含まれます: **Intune Plan 2**、**Remote Help**、**Endpoint Privilege Management**、**Enterprise App Management**、**Advanced Analytics**、**Cloud PKI**。
 >
@@ -127,7 +127,7 @@ flowchart LR
 1. **Microsoft Edge** で **https://admin.cloud.microsoft.com** を開きます。
 
 2. **グローバル管理者**アカウントでサインインします:
-   - **ユーザー名:** `admin@<TenantPrefix>.onmicrosoft.com`
+   - **ユーザー名:** `admin@(ご自身のTenantPrefix).onmicrosoft.com`
    - **パスワード:** (ラボ環境で提供されます)
 
 3. モバイル デバイスで MFA の要求を承認します。

@@ -68,7 +68,7 @@ Microsoft Store アプリは、Microsoft Store を通じて配布されるモダ
 
 1. SEA-DEV1 で **Microsoft Edge** を開き、**Microsoft Intune 管理センター** (**https://intune.microsoft.com**) を開きます。
 
-1. **admin@`<TenantPrefix>`.onmicrosoft.com** としてサインインします。
+1. **admin@(ご自身のTenantPrefix).onmicrosoft.com** としてサインインします。
 
 1. サインインの維持を確認する画面が表示された場合は、**いいえ** を選択します。
 

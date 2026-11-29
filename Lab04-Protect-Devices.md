@@ -80,7 +80,7 @@ Intune と Defender for Endpoint のコネクタは **2 つのポータル** に
 
 1. SEA-DEV1の **Microsoft Edge** で新しいタブを開き、**https://security.microsoft.com** にアクセスします。
 
-2. **admin@<TenantPrefix>.onmicrosoft.com** でサインインします。
+2. **admin@(ご自身のTenantPrefix).onmicrosoft.com** でサインインします。
 
 3. **Microsoft Defender** ポータルの左ナビゲーションで **資産** を展開し、**デバイス** を選択します。
 
@@ -164,7 +164,7 @@ Intune と Defender for Endpoint のコネクタは **2 つのポータル** に
 
 1.  **Microsoft Edge** で新しいタブを開き、**https://security.microsoft.com** にアクセスします。
 
-2. まだサインインしていない場合は、**admin@<TenantPrefix>.onmicrosoft.com** でサインインします。
+2. まだサインインしていない場合は、**admin@(ご自身のTenantPrefix).onmicrosoft.com** でサインインします。
 
 3. **Microsoft Defender ポータル** の左ナビゲーションで **資産** を展開し、**デバイス** を選択します。
 
@@ -847,7 +847,7 @@ Microsoft Defender ポータルと Intune 管理センターを使用して、�
 
 1.  **Microsoft Edge** で、**https://security.microsoft.com** にアクセスします。
 
-2.  **admin@<TenantPrefix>.onmicrosoft.com** でサインインします。
+2.  **admin@(ご自身のTenantPrefix).onmicrosoft.com** でサインインします。
 
 3.  **Microsoft Defender ポータル** で、左ナビゲーションの **露出管理** を展開し、**セキュア スコア** を選択します。
 

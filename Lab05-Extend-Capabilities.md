@@ -1,6 +1,6 @@
 ---
 lab:
-   title: 'Lab 06: 機能の拡張'
+   title: 'Lab 05: 機能の拡張'
    description: 'このラボでは、Remote Help を展開し、Advanced Analytics ダッシュボードを確認します。'
    duration: 25 minutes
    level: 200
@@ -73,7 +73,7 @@ lab:
 
 1. **Microsoft Edge** で、**https://admin.cloud.microsoft.com** に移動します。
 
-1. **admin@<TenantPrefix>.onmicrosoft.com** としてサインインします。
+1. **admin@(ご自身のTenantPrefix).onmicrosoft.com** としてサインインします。
 
 1. **Microsoft 365 管理センター**で、**ユーザー**を展開し、**アクティブなユーザー**を選択します。
 
