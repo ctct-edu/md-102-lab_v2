@@ -68,7 +68,7 @@ lab:
 
 1. **https://intune.microsoft.com** にアクセスします。
 
-2. **admin@ <TenantPrefix> .onmicrosoft.com** としてサインインします。
+2. **admin@(ご自身のTenantPrefix).onmicrosoft.com** としてサインインします。
 
 3. **Microsoft Intune 管理センター** で **デバイス** を選択し、**デバイスの管理** の下で **構成** を選択します。
 
