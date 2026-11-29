@@ -433,7 +433,7 @@ Microsoft 365 Apps (旧称 Office 365 ProPlus) は、Word、Excel、PowerPoint�
 
 1. 各デバイスのインストールの進行状況を確認します。
 
-1. インストールが完了したら、**SEA-DEV1** で **Start** メニューを開き、次のアプリが存在することを確認します。
+1. インストールが完了したら、**SEA-DEV1あるいはSEA-DEV2** で **Start** メニューを開き、次のアプリが存在することを確認します。
    - **Excel**
    - **Word**
    - **PowerPoint**
