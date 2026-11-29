@@ -2,7 +2,7 @@
 lab:
   title: 'ラボ 01: 基盤 — ID、登録、Autopilot'
   description: 'このラボでは、Microsoft Entra ID の ID ガバナンス、デバイスの登録および登録ポリシー、Windows Autopilot を構成し、Intune によるデバイス管理に向けて Microsoft 365 テナントを準備します。'
-  duration: 90 minutes
+  duration: 75 minutes
   level: 200
   islab: true
   primarytopics:

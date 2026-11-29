@@ -2,7 +2,7 @@
 lab:
    title: 'ラボ 03: アプリケーションの管理'
    description: 'このラボでは、Microsoft Store アプリのデプロイ、Win32 アプリケーションのパッケージ化とデプロイ、Microsoft 365 Apps の構成、Enterprise App Catalog の利用、アプリの置き換え (supersedence) の構成、アプリ保護ポリシーの適用を行います。'
-   duration: 100 minutes
+   duration: 70 minutes
    level: 200
    islab: true
    primarytopics:
@@ -42,7 +42,7 @@ flowchart LR
 
 ## ラボの所要時間
 
-**推定所要時間:** 75 分
+**推定所要時間:** 70 分
 
 ## 手順
 

@@ -2,7 +2,7 @@
 lab:
   title: 'Lab 02: Manage and maintain devices'
   description: 'In this lab, you create device configuration profiles, compliance policies, and Windows Update rings, analyze Group Policy Objects for migration, and enable Endpoint analytics and proactive remediations.'
-  duration: 100 minutes
+  duration: 70 minutes
   level: 200
   islab: true
   primarytopics:
@@ -33,7 +33,7 @@ lab:
 
 ## ラボの所要時間
 
-**推定所要時間:** 75 分
+**推定所要時間:** 70 分
 
 ---
 

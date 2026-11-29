@@ -2,7 +2,7 @@
 lab:
    title: 'Lab 04: デバイスの保護'
    description: 'このラボでは、Microsoft Defender for Endpoint を統合し、エンドポイント セキュリティ ポリシーを展開し、BitLocker 暗号化を構成し、Microsoft Cloud PKI を実装します。'
-   duration: 110 minutes
+   duration: 70 minutes
    level: 200
    islab: true
    primarytopics:
@@ -31,7 +31,7 @@ lab:
 
 ## ラボの所要時間
 
-**推定所要時間:** 75 分
+**推定所要時間:** 70 分
 
 ---
 
