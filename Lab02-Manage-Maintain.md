@@ -68,7 +68,7 @@ lab:
 
 1. **https://intune.microsoft.com** にアクセスします。
 
-2. **admin@<TenantPrefix>.onmicrosoft.com** としてサインインします。
+2. **admin@ <TenantPrefix> .onmicrosoft.com** としてサインインします。
 
 3. **Microsoft Intune 管理センター** で **デバイス** を選択し、**デバイスの管理** の下で **構成** を選択します。
 
@@ -583,8 +583,7 @@ flowchart LR
    - **アクティブ時間の開始:** 午前 8:00
    - **アクティブ時間の終了:** 午後 5:00
    - **Windows 更新プログラムを一時停止するためのオプション:** 無効にする
-   - **Windows 更新プログラムのチェックのオプション:** 有効にする
-
+   
 8. **次へ** を選択します。
 
 9. **スコープ タグ** タブで **Pharmacy** を追加し、**次へ** を選択します。
