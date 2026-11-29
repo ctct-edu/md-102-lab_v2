@@ -42,7 +42,7 @@ flowchart LR
 
 ## ラボの所要時間
 
-**推定所要時間:** 90 分
+**推定所要時間:** 75 分
 
 ## 手順
 
@@ -554,27 +554,6 @@ Enterprise App Catalog (Microsoft Intune Suite の一部) は、事前構成さ�
 
 ---
 
-### タスク 3: Company Portal でのアプリの利用可否の確認
-
-1. **SEA-DEV1** で **Start** メニューを開き、`Company Portal` を検索します。
-
-1. **Company Portal** アプリを起動します。
-
-   > [!NOTE]
-   > デバイスに **Company Portal** アプリがない場合は、**Microsoft Edge** を開いて **https://apps.microsoft.com/detail/9wzdncrfj3pz?hl=en-GB&gl=PT** を開き、Microsoft Store から Company Portal アプリをインストールしてから、起動します。
-
-1. **MeganB@`<TenantPrefix>`.OnMicrosoft.com** としてサインインします (まだサインインしていない場合)。
-
-1. **Apps** セクションへ移動します。
-
-1. 利用可能なアプリの一覧に **Google Chrome** が表示されることを確認し、クリックします。
-
-1. **Install** を選択してアプリをインストールできますが、時間がかかるため今回は次の演習に進みます。
-
-**Company Portal からのアプリインストールを確認しました。**
-
----
-
 ## 演習 5: アプリ保護ポリシーの作成
 
 **(ここからまた手元PCでのブラウザー操作に戻ることができます)**
@@ -886,7 +865,6 @@ Intune 管理センターを使用して、すべてのデバイスにわたる�
 **演習 4: Enterprise App Catalog の利用**
 - Enterprise App Catalog (Intune Suite の機能) を参照した
 - 事前構成された設定と検出規則を使用して Google Chrome を追加した
-- Company Portal で使用可能としてアプリをデプロイした
 
 **演習 5: アプリ保護ポリシーの作成**
 

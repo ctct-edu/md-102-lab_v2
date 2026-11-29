@@ -39,7 +39,7 @@ SEA-DEV1／2は Microsoft Entra 参加後に Intune に登録します。SEA-DEV
 
 ## ラボの所要時間
 
-**推定時間:** 90 分
+**推定時間:** 75 分
 
 ---
 
