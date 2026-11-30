@@ -180,7 +180,7 @@ SEA-DEV1は支援する側、SEA-DEV2は支援を受ける側です。画面の�
 
 1. インストール後、**Start** メニューから **Remote Help** を起動します。
 
-1. **MeganB@<TenantPrefix>.OnMicrosoft.com** (ヘルパーの役割) としてサインインします。
+1. **MeganB@(ご自身のTenantPrefix).OnMicrosoft.com** (ヘルパーの役割) としてサインインします。
 
 1. **About your privacy** プロンプトで、**Accept** を選択します。
 
@@ -192,7 +192,7 @@ SEA-DEV1は支援する側、SEA-DEV2は支援を受ける側です。画面の�
 
 1. **Start** メニューから **Remote Help** を起動します。
 
-1. **JoniS@<TenantPrefix>.OnMicrosoft.com** (共有者の役割) としてサインインします。
+1. **JoniS@(ご自身のTenantPrefix).OnMicrosoft.com** (共有者の役割) としてサインインします。
 
 1. **About your privacy** プロンプトで、**Accept** を選択します。
 
